@@ -1,9 +1,11 @@
 # Corgi Ramen Lane
 
-Entry for the make.fun competition "Corgi Astronaut Slurping Ramen in Zero
-Gravity".
+[![make.fun](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8.svg)](https://make.fun/c/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8)
+![rank](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/finobug/corgi-ramen-lane-20261223/rank.svg)
+![reward](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/finobug/corgi-ramen-lane-20261223/reward.svg)
 
-![make.fun](https://make.fun/badge.svg)
+Entry for the make.fun competition
+[Corgi Astronaut Slurping Ramen in Zero Gravity](https://make.fun/c/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8).
 
 A cheerful corgi in a tiny astronaut suit does the breaststroke through a
 space-station cabin, swimming along a floating lane of instant-ramen noodles
